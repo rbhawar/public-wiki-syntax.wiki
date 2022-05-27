@@ -4,9 +4,9 @@ Reference wiki:  https://github.com/Netflix/Hystrix/wiki
 
 # A collapsible section with markdown
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Section 1</summary>
   
-  ## Heading
+  ## Heading 1
   1. A numbered
   2. list
 
@@ -15,17 +15,13 @@ Reference wiki:  https://github.com/Netflix/Hystrix/wiki
 
 </details>
 
-
-
- A collapsible section with markdown
 <details>
-  <summary>Click to expand! 2</summary>
+  <summary>Section 2</summary>
   
-  ## Heading
-  1. A numbered
-  2. list
+  ## Heading 2
 
-     * With some
-     * Sub bullets
+*  This is the data to be organized in bullet points.
+
+
 
 </details>
